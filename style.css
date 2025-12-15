@@ -1,0 +1,54 @@
+.main{
+    width : 80%;
+    background-color: rgb(215, 211, 206);
+    height: 80%;
+    margin: auto;
+    padding: 4%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+h1{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: grey 2px 2px 8px;
+    transition: all 1s ease-in-out;
+}
+.input-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+input{
+    width: 70%;
+    height: 3%;
+    text-align: center;
+}
+.input-section button{
+    width: 20%;
+    height: 5%;
+    margin-left: 2%;
+    background-color: rgb(179, 234, 175);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(120, 199, 120);
+    color: white;
+}
+ul{
+    font-size: large;
+}
+.remove{
+        
+    width: fit-content;
+    height: 5%;
+    background-color: rgb(235, 255, 197);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
